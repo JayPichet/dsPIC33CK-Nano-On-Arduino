@@ -1,5 +1,7 @@
 # Arduino core for the dsPIC33CK Nano board
 
+https://jaypichet.github.io/dsPIC33CK-Nano-On-Arduino/
+
 Arduino support for the custom **dsPIC33CK Nano** breadboard board
 (dsPIC33CK256MC005, USB-C power, 2 × 22 pins, red PCB). It uses the same chip
 as Microchip's EV08P02A Curiosity Nano, and the pin numbering follows that
